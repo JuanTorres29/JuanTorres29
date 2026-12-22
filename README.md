@@ -1,0 +1,22 @@
+# Juan Torres
+
+Data scientist with a background in insurance. I clean and structure data, build predictive models and dashboards, automate processes and develop AI agents.
+
+**Now**
+
+- Monitoring predictive models in production at a global insurer. Before that, pricing at Allianz.
+- Founder of [Cosmo](https://cosmoagente.com), an AI platform in production. [How it is built](https://github.com/JuanTorres29/cosmo-case-study).
+
+**Projects worth opening**
+
+| | |
+|---|---|
+| [motor-insurance-pricing](https://github.com/JuanTorres29/motor-insurance-pricing) | What each driver should pay, from 668,626 policies. Cleaned, modelled, tested on policies it had not seen, and with a page to price any driver. |
+| [receipts-to-spreadsheet](https://github.com/JuanTorres29/receipts-to-spreadsheet) | A thousand photos of receipts read into one sheet. Each one goes in only if its own sums work, and the rest wait for a person with the reason written down. |
+| [insurance-modelops-pipeline](https://github.com/JuanTorres29/insurance-modelops-pipeline) | Nightly scoring and monitoring of a claims model on Snowflake and Airflow 3. It catches a model that went wrong while its inputs still looked normal. |
+| [retail-sales-dashboard](https://github.com/JuanTorres29/retail-sales-dashboard) | A million messy sales lines, reconciled to the penny and turned into one page. |
+| [colombia-dengue-forecasting-tft](https://github.com/JuanTorres29/colombia-dengue-forecasting-tft) | Dengue forecasts four weeks ahead for 376 towns, with a [public dataset](https://www.kaggle.com/datasets/juantorr/dengue-and-climate-data-colombia-20102024). |
+
+**What I use**: Python (pandas, scikit-learn, PyTorch, PySpark), SQL, R, SAS, PostgreSQL, Snowflake, Databricks, Airflow, Power BI, Streamlit, TypeScript, and the Claude and OpenAI APIs.
+
+[LinkedIn](https://www.linkedin.com/in/juan-torres-contreras)
