@@ -12,6 +12,7 @@ Data scientist with a background in insurance. I clean and structure data, build
 | | |
 |---|---|
 | [motor-insurance-pricing](https://github.com/JuanTorres29/motor-insurance-pricing) | What each driver should pay, from 668,626 policies. Cleaned, modelled, tested on policies it had not seen, and with a page to price any driver. |
+| [homeowners-zip-credibility](https://github.com/JuanTorres29/homeowners-zip-credibility) | Should a ZIP code learn from its neighbors? Five references for home insurance prices, tested on Treasury's results for 25,551 ZIP codes. A check on GitHub repeats the whole study from the source files. |
 | [nyc-311-daily-forecast](https://github.com/JuanTorres29/nyc-311-daily-forecast) | New York's 311 requests, seven days ahead. It downloads, checks, forecasts and publishes itself every morning, and opens an alert if something looks wrong. |
 | [receipts-to-spreadsheet](https://github.com/JuanTorres29/receipts-to-spreadsheet) | A thousand photos of receipts read into one sheet. Each one goes in only if its own sums work, and the rest wait for a person with the reason written down. |
 | [insurance-modelops-pipeline](https://github.com/JuanTorres29/insurance-modelops-pipeline) | Nightly scoring and monitoring of a claims model on Snowflake and Airflow 3. It catches a model that went wrong while its inputs still looked normal. |
