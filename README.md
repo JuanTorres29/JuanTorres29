@@ -18,6 +18,12 @@ Data scientist with a background in insurance. I clean and structure data, build
 | [retail-sales-dashboard](https://github.com/JuanTorres29/retail-sales-dashboard) | A million messy sales lines, reconciled to the penny and turned into a web page, a Power BI report and an Excel file. |
 | [colombia-dengue-forecasting-tft](https://github.com/JuanTorres29/colombia-dengue-forecasting-tft) | Dengue forecasts four weeks ahead for 376 towns, with a [public dataset](https://www.kaggle.com/datasets/juantorr/dengue-and-climate-data-colombia-20102024). |
 
+**To open in the browser**
+
+- [Will the money last?](https://juantorres29.github.io/startup-financial-model/) A three-year startup model in Excel. Change the scenario and the findings rewrite themselves.
+- [A recorded meeting that fills in its own form](https://juantorres29.github.io/meeting-to-fact-find/). Every answer keeps the second where it was said, and what is missing becomes a question.
+- [A picture book, read aloud](https://juantorres29.github.io/read-aloud-book/). From a PDF to a narrated video, with each word lit as it sounds.
+
 **What I use**: Python (pandas, scikit-learn, PyTorch, PySpark), SQL, R, SAS, PostgreSQL, Snowflake, Databricks, Airflow, Power BI, Excel, Streamlit, TypeScript, and the Claude and OpenAI APIs.
 
 [LinkedIn](https://www.linkedin.com/in/juan-torres-contreras)
