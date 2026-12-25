@@ -11,7 +11,7 @@ Data scientist with a background in insurance. I clean and structure data, build
 
 | | |
 |---|---|
-| [motor-insurance-pricing](https://github.com/JuanTorres29/motor-insurance-pricing) | What each driver should pay, from 668,626 policies. Cleaned, modelled, tested on policies it had not seen, and with a page to price any driver. |
+| [motor-insurance-pricing](https://github.com/JuanTorres29/motor-insurance-pricing) | What each driver should pay, from 668,626 policies. Cleaned, modeled, tested on policies it had not seen, and with a page to price any driver. |
 | [homeowners-zip-credibility](https://github.com/JuanTorres29/homeowners-zip-credibility) | Should a ZIP code learn from its neighbors? Five references for home insurance prices, tested on Treasury's results for 25,551 ZIP codes. A check on GitHub repeats the whole study from the source files. |
 | [activity-days-credibility](https://github.com/JuanTorres29/activity-days-credibility) | How much is one day of activity data worth? What a day or two keep of what a week of sensor data says about the risk of death. 6,591 people, two devices, credibility and survival models. |
 | [answer-key](https://github.com/JuanTorres29/answer-key) | Two right programs can give two different numbers. What is published for 16 statistical methods, who follows which convention, and one line that compares any function with it. With a small study of what coding assistants get right and what they leave unsaid. |
