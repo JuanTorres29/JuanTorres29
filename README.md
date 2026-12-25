@@ -25,6 +25,7 @@ Data scientist with a background in insurance. I clean and structure data, build
 
 **To open in the browser**
 
+- [Every answer is right](https://juantorres29.github.io/answer-key/). Nine statistical questions on published data, and 23 right answers. See which one your program gives, and what to write in it to get the others.
 - [Will the money last?](https://juantorres29.github.io/startup-financial-model/) A three-year startup model in Excel. Change the scenario and the findings rewrite themselves.
 - [A recorded meeting that fills in its own form](https://juantorres29.github.io/meeting-to-fact-find/). Every answer keeps the second where it was said, and what is missing becomes a question.
 - [A picture book, read aloud](https://juantorres29.github.io/read-aloud-book/). From a PDF to a narrated video, with each word lit as it sounds.
