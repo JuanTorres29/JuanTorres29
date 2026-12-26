@@ -17,6 +17,7 @@ Data scientist with a background in insurance. I clean and structure data, build
 | [answer-key](https://github.com/JuanTorres29/answer-key) | Two right programs can give two different numbers. What is published for 16 statistical methods, who follows which convention, and one line that compares any function with it. With a small study of what coding assistants get right and what they leave unsaid. |
 | [counted-too-early](https://github.com/JuanTorres29/counted-too-early) | AI incidents are counted before they are all in, so the growth comes out too small. How much is missing on that day, a correction tested on five years of past counts, and a forecast to check in January 2027. [A page](https://juantorres29.github.io/counted-too-early/) reads the register again every week. |
 | [not-disclosed-yet](https://github.com/JuanTorres29/not-disclosed-yet) | Data breaches come out months after they happen, so the last quarters always look quiet. How many of this summer's are still to come, from 11,396 notices in four US states, and how often that reading has been right. |
+| [too-early-to-say](https://github.com/JuanTorres29/too-early-to-say) | Crime counts keep growing after the year is over, so every January looks better than it was. Seven cities, 65 weekly reports of the Chicago police, and a check that says whether a number is ready to print. |
 | [nyc-311-daily-forecast](https://github.com/JuanTorres29/nyc-311-daily-forecast) | New York's 311 requests, seven days ahead. It downloads, checks, forecasts and publishes itself every morning, and opens an alert if something looks wrong. |
 | [receipts-to-spreadsheet](https://github.com/JuanTorres29/receipts-to-spreadsheet) | A thousand photos of receipts read into one sheet. Each one goes in only if its own sums work, and the rest wait for a person with the reason written down. |
 | [insurance-modelops-pipeline](https://github.com/JuanTorres29/insurance-modelops-pipeline) | Nightly scoring and monitoring of a claims model on Snowflake and Airflow 3. It catches a model that went wrong while its inputs still looked normal. |
@@ -26,6 +27,7 @@ Data scientist with a background in insurance. I clean and structure data, build
 **To open in the browser**
 
 - [Every answer is right](https://juantorres29.github.io/answer-key/). Nine statistical questions on published data, and 23 right answers. See which one your program gives, and what to write in it to get the others.
+- [Too early to say](https://juantorres29.github.io/too-early-to-say/). Move the date and watch a headline change its mind. Then check a number from your own city.
 - [Will the money last?](https://juantorres29.github.io/startup-financial-model/) A three-year startup model in Excel. Change the scenario and the findings rewrite themselves.
 - [A recorded meeting that fills in its own form](https://juantorres29.github.io/meeting-to-fact-find/). Every answer keeps the second where it was said, and what is missing becomes a question.
 - [A picture book, read aloud](https://juantorres29.github.io/read-aloud-book/). From a PDF to a narrated video, with each word lit as it sounds.
